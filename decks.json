@@ -45,6 +45,21 @@
       "id": "d1842907312",
       "name": "LaserBot Engineering (HSK 1 + Presentation)",
       "cardCount": 137
+    },
+    {
+      "id": "d1783980881940",
+      "name": "Mathematics Terms",
+      "cardCount": 64
+    },
+    {
+      "id": "d1783980881941",
+      "name": "Computer Science Terms",
+      "cardCount": 80
+    },
+    {
+      "id": "d1783980881942",
+      "name": "Electrical Engineering Terms",
+      "cardCount": 80
     }
   ]
 }
