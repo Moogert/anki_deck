@@ -1,0 +1,45 @@
+{
+  "schema": "xue-anki-export/v1",
+  "decks": [
+    {
+      "id": "d1783980881932",
+      "name": "ALL HSK V2",
+      "cardCount": 66
+    },
+    {
+      "id": "d1783980881933",
+      "name": "ALL HSK V2::HSK 3.0 Level 1",
+      "cardCount": 711
+    },
+    {
+      "id": "d1783980881934",
+      "name": "ALL HSK V2::HSK 3.0 Level 2",
+      "cardCount": 1048
+    },
+    {
+      "id": "d1783980881935",
+      "name": "ALL HSK V2::HSK 3.0 Level 3",
+      "cardCount": 1420
+    },
+    {
+      "id": "d1783980881936",
+      "name": "ALL HSK V2::HSK 3.0 Level 4",
+      "cardCount": 1462
+    },
+    {
+      "id": "d1783980881937",
+      "name": "ALL HSK V2::HSK 3.0 Level 5",
+      "cardCount": 1607
+    },
+    {
+      "id": "d1783980881938",
+      "name": "ALL HSK V2::HSK 3.0 Level 6",
+      "cardCount": 1674
+    },
+    {
+      "id": "d1783980881939",
+      "name": "ALL HSK V2::HSK 3.0 Level 7-9",
+      "cardCount": 8048
+    }
+  ]
+}

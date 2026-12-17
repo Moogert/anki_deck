@@ -1,0 +1,13 @@
+{
+  "schema": "xue-anki-export/v1",
+  "revision": "a15b32e208186a2c",
+  "generatedAt": "2026-12-17T15:05:27Z",
+  "decks": 8,
+  "cards": 16036,
+  "audioClips": 10177,
+  "dataFiles": [
+    "decks.json",
+    "cards.jsonl"
+  ],
+  "audioDirectory": "audio"
+}
