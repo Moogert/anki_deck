@@ -21,6 +21,25 @@ It is exported from my local Anki collection.
 
 - LaserBot Engineering (HSK 1 + Presentation) — 137 cards
 
+## Contributing vocabulary — agent skill
+
+Other LLMs and human helpers should start with the repo-local
+**[Xue Vocab Curator skill](.agents/skills/xue-vocab-curator/SKILL.md)**. It explains
+the JSONL schema, one-syllable-per-token tone-marked pinyin, Simplified/Traditional
+fields, plain-text English senses, stable IDs, MP3 naming, manifest revisions, and
+the pre-commit workflow. `AGENTS.md` and `CLAUDE.md` point agents to it.
+
+After changing cards, audio or decks, recompute metadata and validate:
+
+```bash
+python .agents/skills/xue-vocab-curator/scripts/finalize_deck.py
+python .agents/skills/xue-vocab-curator/scripts/validate_deck.py
+```
+
+The validator emits structured warnings/errors (`--json`) and has a `--strict`
+mode. Legacy imported records with grouped pinyin tokens are tolerated as warnings;
+new vocabulary should use one syllable per token for accurate tone colours.
+
 ## Format
 
 `manifest.json` identifies the schema revision and counts. `decks.json` lists deck
