@@ -3,10 +3,10 @@
 This repository is the sync source for the **Xue Cards** applet on my Portal.
 It is exported from my local Anki collection.
 
-- **16,036 cards** across **8 decks**
-- **10,177 Mandarin pronunciation recordings** in `audio/`
-- Revision: `7174f2d4833626ad`
-- Generated: 2026-12-17T15:17:19Z
+- **16,173 cards** across **9 decks**
+- **10,314 Mandarin pronunciation recordings** in `audio/`
+- Revision: `77375bb911bad47e`
+- Generated: 2026-12-17T15:18:17Z
 
 ## Decks
 
@@ -18,6 +18,8 @@ It is exported from my local Anki collection.
 - HSK 3.0 Level 5 — 1,607 cards
 - HSK 3.0 Level 6 — 1,674 cards
 - HSK 3.0 Level 7-9 — 8,048 cards
+
+- LaserBot Engineering (HSK 1 + Presentation) — 137 cards
 
 ## Format
 

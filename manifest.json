@@ -1,10 +1,10 @@
 {
   "schema": "xue-anki-export/v1",
-  "revision": "7174f2d4833626ad",
-  "generatedAt": "2026-12-17T15:17:19Z",
-  "decks": 8,
-  "cards": 16036,
-  "audioClips": 10177,
+  "revision": "77375bb911bad47e",
+  "generatedAt": "2026-12-17T15:18:17Z",
+  "decks": 9,
+  "cards": 16173,
+  "audioClips": 10314,
   "dataFiles": [
     "decks.json",
     "cards.jsonl"
