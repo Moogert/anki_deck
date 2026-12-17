@@ -5,8 +5,8 @@ It is exported from my local Anki collection.
 
 - **16,036 cards** across **8 decks**
 - **10,177 Mandarin pronunciation recordings** in `audio/`
-- Revision: `a15b32e208186a2c`
-- Generated: 2026-12-17T15:05:27Z
+- Revision: `7174f2d4833626ad`
+- Generated: 2026-12-17T15:17:19Z
 
 ## Decks
 
