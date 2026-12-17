@@ -5,8 +5,8 @@ It contains the export from my local Anki collection plus curated technical voca
 
 - **16,397 cards** across **12 decks**
 - **10,538 Mandarin pronunciation recordings** in `audio/`
-- Revision: `c6f9b25bd3e87be4`
-- Generated: 2026-12-17T18:27:47Z
+- Revision: `c51df1b2fb47517b`
+- Generated: 2026-12-17T18:30:42Z
 
 ## Decks
 
@@ -22,7 +22,7 @@ It contains the export from my local Anki collection plus curated technical voca
 - LaserBot Engineering (HSK 1 + Presentation) — 137 cards
 - Mathematics Terms — 64 cards
 - Computer Science Terms — 80 cards
-- Electrical Engineering Terms — 80 cards
+- Electrical Engineering — 80 cards
 
 The three technical decks add **224 cards and 224 Mandarin audio clips** with Simplified/Traditional scripts, one-syllable-per-token tone-marked pinyin, plain English definitions, and stable ASCII ids (`math001…`, `cs001…`, `ee001…`). Mathematics covers algebra, calculus, linear algebra, topology, probability/statistics; Computer Science covers programming, data structures, algorithms, operating systems, databases, networking, Git, security and machine learning; Electrical Engineering covers circuits, components, electromagnetism, AC analysis, electronics and digital logic. Existing HSK and LaserBot records are unchanged.
 
